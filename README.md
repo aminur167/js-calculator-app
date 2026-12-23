@@ -2,6 +2,11 @@
 
 Fully functional web calculator with both mouse and keyboard input support, arithmetic operations, and error handling.
 
+
+## Preview
+
+![js-calculator-app Preview](./docs/preview.png)
+
 ## Features
 
 - Basic arithmetic: addition, subtraction, multiplication, division
